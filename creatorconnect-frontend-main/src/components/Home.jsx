@@ -112,6 +112,34 @@ function Home() {
           </p>
         </Link>
 
+        {/* Chat */}
+        <Link
+          to="/chat"
+          className="bg-white dark:bg-gray-800 rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow group"
+        >
+          <div className="w-12 h-12 bg-gray-100 dark:bg-gray-700 rounded-lg flex items-center justify-center mb-4">
+            <svg
+              className="w-6 h-6 text-gray-900 dark:text-white"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth={2}
+                d="M8 10h.01M12 10h.01M16 10h.01M21 12c0 3.866-3.582 7-8 7a8.98 8.98 0 01-4-.9L3 19l1.1-4.9A6.978 6.978 0 013 12c0-3.866 3.582-7 8-7s8 3.134 8 7z"
+              />
+            </svg>
+          </div>
+          <h3 className="font-semibold text-gray-900 dark:text-white mb-2 group-hover:underline">
+            Chat
+          </h3>
+          <p className="text-sm text-gray-600 dark:text-gray-400">
+            Message other creators directly
+          </p>
+        </Link>
+
         {/* Analytics */}
         <div className="bg-white dark:bg-gray-800 rounded-lg shadow-md p-6">
           <div className="w-12 h-12 bg-gray-100 dark:bg-gray-700 rounded-lg flex items-center justify-center mb-4">

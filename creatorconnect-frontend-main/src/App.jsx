@@ -14,6 +14,7 @@ import VerifyOTP from "./components/VerifyOTP";
 import Home from "./components/Home";
 import Assets from "./components/Assets";
 import CreateAsset from "./components/CreateAsset";
+import Chat from "./components/Chat";
 
 function App() {
   return (
@@ -60,6 +61,14 @@ function App() {
               element={
                 <ProtectedRoute>
                   <CreateAsset />
+                </ProtectedRoute>
+              }
+            />
+            <Route
+              path="/chat"
+              element={
+                <ProtectedRoute>
+                  <Chat />
                 </ProtectedRoute>
               }
             />

@@ -15,11 +15,10 @@ function Login() {
   const [error, setError] = useState("");
   const [successMessage, setSuccessMessage] = useState("");
 
-  // Show success message if redirected from registration
   useEffect(() => {
     if (location.state?.message) {
       setSuccessMessage(location.state.message);
-      // Clear the message after 5 seconds
+
       const timer = setTimeout(() => {
         setSuccessMessage("");
       }, 5000);
@@ -62,7 +61,6 @@ function Login() {
         throw new Error(data.message || "Login failed");
       }
 
-      // Use AuthContext to store user data
       login(data.user, data.token);
 
       navigate("/home");
